@@ -1,0 +1,17 @@
+{
+  "board": "esp32",
+  "latest": {
+    "version": "1.0.0",
+    "url": "https://skyboo21.github.io/ota-robot-pemadam-gasik/kel01/fw-esp32-1.0.0.bin",
+    "md5": "da72698244fd92332c2863fb3553fbb3",
+    "sha256": "bf62e28d74b4411e3c20450a10a9cde0c8acf37908e70d4ceeb848c079dc9073",
+    "size": 1167472
+  },
+  "stable": {
+    "version": "1.0.0",
+    "url": "https://skyboo21.github.io/ota-robot-pemadam-gasik/kel01/fw-esp32-1.0.0.bin",
+    "md5": "da72698244fd92332c2863fb3553fbb3",
+    "sha256": "bf62e28d74b4411e3c20450a10a9cde0c8acf37908e70d4ceeb848c079dc9073",
+    "size": 1167472
+  }
+}
